@@ -101,13 +101,15 @@ skipping the item, the value for taking it, and the resulting cell value.
 
 | Cell | Skip | Take | Result |
 |---|---|---|---|
-| `dp[2][5]` | TODO | TODO | TODO |
-| `dp[2][10]` | TODO | TODO | TODO |
-| `dp[3][10]` | TODO | TODO | TODO |
+| `dp[2][5]` | dp[1][5] = 0 | 20 + dp[1][0] = 20 | 20 |
+| `dp[2][10]` | dp[1][10] = 30 | 20 + dp[1][5] = 20 | 30 |
+| `dp[3][10]` | dp[2][10] = 30 | 20 + dp[2][5] = 40 | 40 |
 
 Which items produce the final answer? Give their total weight and value.
 
-**TODO**
+- Items 2 and 3
+- total weight is 5 + 5 = 10
+- total value is 20 + 20 = 40
 
 ### Recover the selected items
 
