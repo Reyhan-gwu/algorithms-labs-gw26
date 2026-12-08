@@ -84,13 +84,13 @@ candidate. Use values available in that round.
 
 | Round | Entry | Old value | Candidate | New value |
 |---|---|---|---|---|
-| `B` | `A -> C` | 7 | TODO | TODO |
-| `C` | `A -> D` | infinity | TODO | TODO |
-| `C` | `B -> D` | infinity | TODO | TODO |
+| `B` | `A -> C` | 7 | d[A][B] + d[B][C] = 3 + 2 = 5 | 5 |
+| `C` | `A -> D` | infinity | d[A][C] + d[C][D] = 5 + 1 = 6 | 6 |
+| `C` | `B -> D` | infinity | d[B][C] + d[C][D] = 2 + 1 = 3 | 3 |
 
 Give a shortest path from `A` to `D` and its length. 
 
-[**TODO**]
+A -> B -> C -> D, length 6
 
 ### 1.2 Implementation and analysis
 
@@ -158,8 +158,8 @@ Use `a = "cat"` and `b = "cut"`. The first two rows are provided.
 |---|---|---|---|---|
 | Empty | 0 | 1 | 2 | 3 |
 | c | 1 | 0 | 1 | 2 |
-| ca | 2 | TODO | TODO | TODO |
-| cat | 3 | TODO | TODO | TODO |
+| ca | 2 | 1 | 1 | 2 |
+| cat | 3 | 2 | 2 | 1 |
 
 **TODO 2.1:** Fill the six cells. For `dp[2][2]`, show all three candidate
 costs and identify the operation that produces the minimum. 
